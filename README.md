@@ -176,6 +176,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0009-palindrome-number) |
+| [0231-power-of-two](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0231-power-of-two) |
 | [0279-perfect-squares](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0279-perfect-squares) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -235,6 +236,7 @@
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0021-merge-two-sorted-lists) |
+| [0231-power-of-two](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0509-fibonacci-number) |
 ## String Matching
 |  |
@@ -326,6 +328,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0260-single-number-iii) |
 | [0476-number-complement](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0476-number-complement) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
