@@ -79,6 +79,7 @@
 | [0200-number-of-islands](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0213-house-robber-ii) |
 | [0260-single-number-iii](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0260-single-number-iii) |
+| [0304-range-sum-query-2d-immutable](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [0322-coin-change](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0377-combination-sum-iv) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -269,6 +270,7 @@
 | [0054-spiral-matrix](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0054-spiral-matrix) |
 | [0130-surrounded-regions](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0200-number-of-islands) |
+| [0304-range-sum-query-2d-immutable](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [0542-01-matrix](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0542-01-matrix) |
 | [1260-shift-2d-grid](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/1260-shift-2d-grid) |
 ## Simulation
@@ -373,6 +375,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0304-range-sum-query-2d-immutable](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [3903-smallest-stable-index-i](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/3903-smallest-stable-index-i) |
 ## Bracket Sequences
 |  |
@@ -384,6 +387,7 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0146-lru-cache) |
+| [0304-range-sum-query-2d-immutable](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0304-range-sum-query-2d-immutable) |
 ## Doubly-Linked List
 |  |
 | ------- |
