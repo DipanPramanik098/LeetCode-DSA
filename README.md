@@ -140,6 +140,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+| [3894-traffic-signal-color](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -193,6 +194,7 @@
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3783-mirror-distance-of-an-integer](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/3783-mirror-distance-of-an-integer) |
 | [3875-construct-uniform-parity-array-i](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -278,6 +280,7 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/0054-spiral-matrix) |
 | [1260-shift-2d-grid](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/1260-shift-2d-grid) |
+| [3894-traffic-signal-color](https://github.com/DipanPramanik098/LeetCode-DSA/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
